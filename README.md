@@ -57,7 +57,7 @@ The result holds the two chart paths, the feedback, the insights and any error. 
 
 | V1 | V2 |
 | --- | --- |
-| ![V1 chart](screenshots/chart_v1.png) | ![V2 chart](screenshots/chart_v2.png) |
+| ![V1 chart](chart_v1.png) | ![V2 chart](chart_v2.png) |
 
 In this run V2 was **worse** than V1: it added units sold, which made the chart cluttered and left the legend empty. A second version is not automatically a better one.
 
